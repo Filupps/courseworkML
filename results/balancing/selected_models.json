@@ -1,0 +1,282 @@
+{
+  "dataset_id": "pakdd2009_empulse_v1",
+  "training_split": "T",
+  "calibration_split": "C",
+  "diagnostic_split": "V",
+  "final_test_completed": false,
+  "E_predicted": false,
+  "model_seed": 42,
+  "main_sampling_seed": 17,
+  "extra_sampling_seeds": [
+    43,
+    71
+  ],
+  "selection_metric": "mean_cv_log_loss",
+  "selection_direction": "minimize",
+  "numeric_features": [
+    "AGE",
+    "MONTHS_IN_RESIDENCE",
+    "MONTHS_IN_THE_JOB",
+    "MATE_INCOME",
+    "PERSONAL_NET_INCOME",
+    "QUANT_BANKING_ACCOUNTS",
+    "QUANT_ADDITIONAL_CARDS_IN_THE_APPLICATION"
+  ],
+  "categorical_features": [
+    "ID_SHOP",
+    "SEX",
+    "MARITAL_STATUS",
+    "FLAG_RESIDENCIAL_PHONE",
+    "AREA_CODE_RESIDENCIAL_PHONE",
+    "RESIDENCE_TYPE",
+    "FLAG_MOTHERS_NAME",
+    "FLAG_FATHERS_NAME",
+    "FLAG_RESIDENCE_TOWN_eq_WORKING_TOWN",
+    "FLAG_RESIDENCE_STATE_eq_WORKING_STATE",
+    "PROFESSION_CODE",
+    "FLAG_RESIDENCIAL_ADDRESS_eq_POSTAL_ADDRESS",
+    "FLAG_OTHER_CARD",
+    "FLAG_MOBILE_PHONE",
+    "FLAG_CONTACT_PHONE",
+    "COD_APPLICATION_BOOTH"
+  ],
+  "feature_columns": [
+    "ID_SHOP",
+    "SEX",
+    "MARITAL_STATUS",
+    "AGE",
+    "FLAG_RESIDENCIAL_PHONE",
+    "AREA_CODE_RESIDENCIAL_PHONE",
+    "RESIDENCE_TYPE",
+    "MONTHS_IN_RESIDENCE",
+    "FLAG_MOTHERS_NAME",
+    "FLAG_FATHERS_NAME",
+    "FLAG_RESIDENCE_TOWN_eq_WORKING_TOWN",
+    "FLAG_RESIDENCE_STATE_eq_WORKING_STATE",
+    "MONTHS_IN_THE_JOB",
+    "PROFESSION_CODE",
+    "MATE_INCOME",
+    "FLAG_RESIDENCIAL_ADDRESS_eq_POSTAL_ADDRESS",
+    "FLAG_OTHER_CARD",
+    "QUANT_BANKING_ACCOUNTS",
+    "FLAG_MOBILE_PHONE",
+    "FLAG_CONTACT_PHONE",
+    "PERSONAL_NET_INCOME",
+    "COD_APPLICATION_BOOTH",
+    "QUANT_ADDITIONAL_CARDS_IN_THE_APPLICATION"
+  ],
+  "input_hashes": {
+    "data/processed/creditscoring2_cleaned.csv": "be71637a164631a5cbb12f08e9f5694a294e991994141d1225e519bf1df8c631",
+    "data/splits/pakdd2009_empulse_v1.csv": "d043fcce9ace3c5a99c9fdff2164c822c66b8cc303bc567f49f7a7b26b9d78a3",
+    "data/splits/pakdd2009_empulse_v1_cv3.csv": "1c814dc51c3ac74abcf7de6cf7395c07b994628ef556777e206c01255bb5d59b",
+    "results/baseline/selected_models.json": "cdf3e2826500bfd0a21f8fca28407bfa35140f119f821d9df2100d424836d7b0",
+    "results/baseline/cv_scores.csv": "88c32de6a38c2c4bc91fdaaf23bf5adbb5222cea04657a92519f982f71f89d60",
+    "results/baseline/cv_summary.csv": "2e3fe2d750602be3c37d199fff189ff01a7f544e463477b8a700206c4390310d",
+    "results/baseline/predictions_C.csv": "d58645a922a558754bf990a9569edb17454a42eb62222089c499154b072bd881",
+    "results/baseline/predictions_V.csv": "f1264833051df692e27246de22c7ee22d2f4876653d0e0dc984215fc538f0b0f",
+    "data/processed/balancing/balancing_config.json": "4068f0edbc9881a7fb2dc59d06c0da407059306df996f54080d36bd12d8c0a5b",
+    "data/processed/balancing/T_sample_weights.csv": "4c9898970efe1a65544b4fcac76efc2c0ae942bb823e7ea07ad6576c1eb5d85e",
+    "data/processed/balancing/rus_selection_seed17.csv": "6b377f0b89bac5e1d646e6b02d6149a7a740c620244c741693af0bcb2ac6770e",
+    "data/processed/balancing/rus_selection_seed43.csv": "b6940b7432e281f4d343ddc3bd3d836e2f9a793d0279d8268e4c1b96ab8e0037",
+    "data/processed/balancing/rus_selection_seed71.csv": "f1c1c2318f2a93d4326fe627f59a0f6e5bb391e7e3937beee2ff4332df280742"
+  },
+  "variant_specs": [
+    {
+      "variant_id": "logistic_regression__none",
+      "model": "logistic_regression",
+      "balancing": "none",
+      "sampling_seed": null,
+      "primary": true,
+      "config_id": "lr_C_0.1",
+      "params": {
+        "C": 0.1
+      }
+    },
+    {
+      "variant_id": "logistic_regression__weighted",
+      "model": "logistic_regression",
+      "balancing": "weighted",
+      "sampling_seed": null,
+      "primary": true,
+      "config_id": "lr_C_0.1",
+      "params": {
+        "C": 0.1
+      }
+    },
+    {
+      "variant_id": "logistic_regression__rus",
+      "model": "logistic_regression",
+      "balancing": "rus",
+      "sampling_seed": 17,
+      "primary": true,
+      "config_id": "lr_C_0.1",
+      "params": {
+        "C": 0.1
+      }
+    },
+    {
+      "variant_id": "lightgbm__none",
+      "model": "lightgbm",
+      "balancing": "none",
+      "sampling_seed": null,
+      "primary": true,
+      "config_id": "lgb_15_100",
+      "params": {
+        "num_leaves": 15,
+        "n_estimators": 100
+      }
+    },
+    {
+      "variant_id": "lightgbm__weighted",
+      "model": "lightgbm",
+      "balancing": "weighted",
+      "sampling_seed": null,
+      "primary": true,
+      "config_id": "lgb_15_200",
+      "params": {
+        "n_estimators": 200,
+        "num_leaves": 15
+      }
+    },
+    {
+      "variant_id": "lightgbm__rus",
+      "model": "lightgbm",
+      "balancing": "rus",
+      "sampling_seed": 17,
+      "primary": true,
+      "config_id": "lgb_15_100",
+      "params": {
+        "n_estimators": 100,
+        "num_leaves": 15
+      }
+    },
+    {
+      "variant_id": "logistic_regression__rus_seed43",
+      "model": "logistic_regression",
+      "balancing": "rus",
+      "sampling_seed": 43,
+      "primary": false,
+      "config_id": "lr_C_0.1",
+      "params": {
+        "C": 0.1
+      }
+    },
+    {
+      "variant_id": "logistic_regression__rus_seed71",
+      "model": "logistic_regression",
+      "balancing": "rus",
+      "sampling_seed": 71,
+      "primary": false,
+      "config_id": "lr_C_0.1",
+      "params": {
+        "C": 0.1
+      }
+    },
+    {
+      "variant_id": "lightgbm__rus_seed43",
+      "model": "lightgbm",
+      "balancing": "rus",
+      "sampling_seed": 43,
+      "primary": false,
+      "config_id": "lgb_15_100",
+      "params": {
+        "n_estimators": 100,
+        "num_leaves": 15
+      }
+    },
+    {
+      "variant_id": "lightgbm__rus_seed71",
+      "model": "lightgbm",
+      "balancing": "rus",
+      "sampling_seed": 71,
+      "primary": false,
+      "config_id": "lgb_15_100",
+      "params": {
+        "n_estimators": 100,
+        "num_leaves": 15
+      }
+    }
+  ],
+  "model_files": {
+    "logistic_regression__none": {
+      "path": "models/scoring/logistic_regression__none.joblib",
+      "sha256": "d179260c0dc51be8296c9454ffdab6f03478e15886930faac8fce699f197b5be"
+    },
+    "logistic_regression__weighted": {
+      "path": "models/scoring/logistic_regression__weighted.joblib",
+      "sha256": "735dbfeef37b2df47533e656cf5e9d586fc792dd800b000dae5a73306f0cfbd8"
+    },
+    "logistic_regression__rus": {
+      "path": "models/scoring/logistic_regression__rus.joblib",
+      "sha256": "3704d407cbf969014ac598a7c339bb1f7d04c6a18f7936d4292d22019f08a6b3"
+    },
+    "lightgbm__none": {
+      "path": "models/scoring/lightgbm__none.joblib",
+      "sha256": "7ea09da80350f06946ae9d5d3fa58eb15e5440c65578e60bdc833f6a88bcd9c9"
+    },
+    "lightgbm__weighted": {
+      "path": "models/scoring/lightgbm__weighted.joblib",
+      "sha256": "0144ce76fd94330c03b6cf085c188042f7c83c95da6af07c1e1f36dab2ab86e4"
+    },
+    "lightgbm__rus": {
+      "path": "models/scoring/lightgbm__rus.joblib",
+      "sha256": "6d25da3ff401be92d3f61f7d9b14c45c3e2f11144c0f57f62d3cad786929e42d"
+    },
+    "logistic_regression__rus_seed43": {
+      "path": "models/scoring/logistic_regression__rus_seed43.joblib",
+      "sha256": "30c5e966d175817dc9873a2698ffa9d23cea0dd0cd57f0eca1cd2139bc0ade42"
+    },
+    "logistic_regression__rus_seed71": {
+      "path": "models/scoring/logistic_regression__rus_seed71.joblib",
+      "sha256": "f58ab66395c2c0e3f06737d2782cfc10d9c346917999359617940303dc37deb1"
+    },
+    "lightgbm__rus_seed43": {
+      "path": "models/scoring/lightgbm__rus_seed43.joblib",
+      "sha256": "b5f85c5ae95810a7ece056ee77635e4be5d0c76c905f5b24577807cbd75b2bb9"
+    },
+    "lightgbm__rus_seed71": {
+      "path": "models/scoring/lightgbm__rus_seed71.joblib",
+      "sha256": "47d5c98a2e367f6fce6c699d0b7e74c93b7269c27438a499b78798a519ca6c2c"
+    }
+  },
+  "dummy_probability": 0.19886995976371885,
+  "calibration": {
+    "input": "logit(clipped_p_bad)",
+    "epsilon": 1e-06,
+    "C": 1000000.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "tol": 1e-09,
+    "class_weight": null
+  },
+  "rus_sensitivity": "fixed hyperparameters selected with sampling_seed=17; no best-seed selection",
+  "bootstrap_V": {
+    "n_resamples": 2000,
+    "seed": 2026,
+    "confidence_level": 0.95,
+    "method": "paired row percentile, fixed models; exploratory"
+  },
+  "hypotheses": {
+    "H1": "positive Brier weighted raw minus none raw, LR",
+    "H2": "negative Brier weighted sigmoid minus weighted raw, LR",
+    "H3": "pending economic evaluation",
+    "H4": "pending economic evaluation"
+  },
+  "limitations": [
+    "No customer identifiers",
+    "No application dates for temporal validation",
+    "Target horizon not confirmed",
+    "Tuning and CV comparison share folds",
+    "V results are preliminary"
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3"
+  }
+}

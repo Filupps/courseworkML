@@ -1,0 +1,5 @@
+split,model,max_absolute_difference
+C,logistic_regression,9.71445146547012e-17
+C,lightgbm,9.71445146547012e-17
+V,logistic_regression,9.71445146547012e-17
+V,lightgbm,9.71445146547012e-17

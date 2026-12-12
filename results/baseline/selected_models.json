@@ -1,0 +1,122 @@
+{
+  "dataset_id": "pakdd2009_empulse_v1",
+  "training_split": "T",
+  "prediction_splits": [
+    "C",
+    "V"
+  ],
+  "balancing": "none",
+  "calibration": "none",
+  "selection_metric": "mean_cv_log_loss",
+  "selection_direction": "minimize",
+  "cv": {
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "data_sha256": "be71637a164631a5cbb12f08e9f5694a294e991994141d1225e519bf1df8c631",
+  "split_sha256": "d043fcce9ace3c5a99c9fdff2164c822c66b8cc303bc567f49f7a7b26b9d78a3",
+  "feature_columns": [
+    "ID_SHOP",
+    "SEX",
+    "MARITAL_STATUS",
+    "AGE",
+    "FLAG_RESIDENCIAL_PHONE",
+    "AREA_CODE_RESIDENCIAL_PHONE",
+    "RESIDENCE_TYPE",
+    "MONTHS_IN_RESIDENCE",
+    "FLAG_MOTHERS_NAME",
+    "FLAG_FATHERS_NAME",
+    "FLAG_RESIDENCE_TOWN_eq_WORKING_TOWN",
+    "FLAG_RESIDENCE_STATE_eq_WORKING_STATE",
+    "MONTHS_IN_THE_JOB",
+    "PROFESSION_CODE",
+    "MATE_INCOME",
+    "FLAG_RESIDENCIAL_ADDRESS_eq_POSTAL_ADDRESS",
+    "FLAG_OTHER_CARD",
+    "QUANT_BANKING_ACCOUNTS",
+    "FLAG_MOBILE_PHONE",
+    "FLAG_CONTACT_PHONE",
+    "PERSONAL_NET_INCOME",
+    "COD_APPLICATION_BOOTH",
+    "QUANT_ADDITIONAL_CARDS_IN_THE_APPLICATION"
+  ],
+  "numeric_features": [
+    "AGE",
+    "MONTHS_IN_RESIDENCE",
+    "MONTHS_IN_THE_JOB",
+    "MATE_INCOME",
+    "PERSONAL_NET_INCOME",
+    "QUANT_BANKING_ACCOUNTS",
+    "QUANT_ADDITIONAL_CARDS_IN_THE_APPLICATION"
+  ],
+  "categorical_features": [
+    "ID_SHOP",
+    "SEX",
+    "MARITAL_STATUS",
+    "FLAG_RESIDENCIAL_PHONE",
+    "AREA_CODE_RESIDENCIAL_PHONE",
+    "RESIDENCE_TYPE",
+    "FLAG_MOTHERS_NAME",
+    "FLAG_FATHERS_NAME",
+    "FLAG_RESIDENCE_TOWN_eq_WORKING_TOWN",
+    "FLAG_RESIDENCE_STATE_eq_WORKING_STATE",
+    "PROFESSION_CODE",
+    "FLAG_RESIDENCIAL_ADDRESS_eq_POSTAL_ADDRESS",
+    "FLAG_OTHER_CARD",
+    "FLAG_MOBILE_PHONE",
+    "FLAG_CONTACT_PHONE",
+    "COD_APPLICATION_BOOTH"
+  ],
+  "selected_models": {
+    "dummy": {
+      "model": "dummy",
+      "config_id": "dummy_prior",
+      "params": {}
+    },
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "config_id": "lr_C_0.1",
+      "params": {
+        "C": 0.1
+      }
+    },
+    "lightgbm": {
+      "model": "lightgbm",
+      "config_id": "lgb_15_100",
+      "params": {
+        "num_leaves": 15,
+        "n_estimators": 100
+      }
+    }
+  },
+  "shared_settings": {
+    "logistic_regression": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "regularization": "L2",
+      "class_weight": null
+    },
+    "lightgbm": {
+      "learning_rate": 0.05,
+      "min_child_samples": 50,
+      "reg_lambda": 1.0,
+      "class_weight": null,
+      "scale_pos_weight": 1.0,
+      "is_unbalance": false,
+      "n_jobs": 2,
+      "random_state": 42,
+      "deterministic": true,
+      "force_col_wise": true
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8"
+  }
+}

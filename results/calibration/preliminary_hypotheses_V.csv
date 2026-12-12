@@ -1,0 +1,3 @@
+hypothesis,comparison,split,effect,ci_low,ci_high,confidence_level,expected_direction,interpretation,final_test_completed
+H1,Brier weighted raw минус Brier none raw,V,0.07973519002405088,0.07266931730387886,0.0870488628707208,0.95,positive,Направление согласуется с гипотезой на V,False
+H2,Brier weighted sigmoid минус Brier weighted raw,V,-0.07967782091155431,-0.0870622362212313,-0.07256646517039786,0.95,negative,Направление согласуется с гипотезой на V,False

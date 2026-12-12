@@ -1,0 +1,11 @@
+variant_id,model,balancing,sampling_seed,primary,delta_roc_auc,delta_average_precision,delta_brier_score,delta_log_loss
+logistic_regression__none,logistic_regression,none,,True,0.0,0.0,-1.9185853185332835e-05,-6.485721139937173e-05
+logistic_regression__weighted,logistic_regression,weighted,,True,0.0,0.0,-0.07967782091155429,-0.17880903609945792
+logistic_regression__rus,logistic_regression,rus,17.0,True,0.0,0.0,-0.08200160945008295,-0.18371918370484291
+lightgbm__none,lightgbm,none,,True,0.0,0.0,-1.2311295355171836e-05,-1.4437499692543376e-05
+lightgbm__weighted,lightgbm,weighted,,True,0.0,0.0,-0.0730668602350241,-0.16442253525177525
+lightgbm__rus,lightgbm,rus,17.0,True,0.0,0.0,-0.07883710107683153,-0.17778860926105794
+logistic_regression__rus_seed43,logistic_regression,rus,43.0,False,0.0,0.0,-0.08000002343444898,-0.17913258377567398
+logistic_regression__rus_seed71,logistic_regression,rus,71.0,False,0.0,0.0,-0.08154892572285155,-0.18216742908415134
+lightgbm__rus_seed43,lightgbm,rus,43.0,False,0.0,0.0,-0.07734710975530068,-0.1744484454887898
+lightgbm__rus_seed71,lightgbm,rus,71.0,False,0.0,0.0,-0.07859613924287964,-0.17635285803662992

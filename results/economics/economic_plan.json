@@ -1,0 +1,650 @@
+{
+  "dataset_id": "pakdd2009_empulse_v1",
+  "selection_split": "V",
+  "evaluation_split": "E",
+  "scenarios": [
+    {
+      "scenario": "main",
+      "R": 8.0,
+      "D": 60.0
+    },
+    {
+      "scenario": "lower_income",
+      "R": 4.0,
+      "D": 60.0
+    },
+    {
+      "scenario": "higher_income",
+      "R": 12.0,
+      "D": 60.0
+    },
+    {
+      "scenario": "lower_loss",
+      "R": 8.0,
+      "D": 30.0
+    },
+    {
+      "scenario": "higher_loss",
+      "R": 8.0,
+      "D": 90.0
+    }
+  ],
+  "approval_rule": "p_bad < threshold; equality means reject",
+  "utility": "approved * (R * (1-y) - D * y); mean over all applications",
+  "tie_rule": "max total utility; min approved; prediction_key then policy",
+  "P2": [
+    {
+      "scenario": "main",
+      "prediction_key": "dummy__none::none",
+      "P2": 0.0
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__none::none",
+      "P2": 0.11562434635791981
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__none::sigmoid",
+      "P2": 0.11032130091097381
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__rus::none",
+      "P2": 0.3448724023240742
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__rus::sigmoid",
+      "P2": 0.11556617172581941
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__rus_seed43::none",
+      "P2": 0.3410658678157796
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__rus_seed43::sigmoid",
+      "P2": 0.11216227832556401
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__rus_seed71::none",
+      "P2": 0.36864966677792405
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__rus_seed71::sigmoid",
+      "P2": 0.12459698400560801
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__weighted::none",
+      "P2": 0.33121324380505174
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "lightgbm__weighted::sigmoid",
+      "P2": 0.11573035630118951
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__none::none",
+      "P2": 0.09791661810639242
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__none::sigmoid",
+      "P2": 0.09903698852508601
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__rus::none",
+      "P2": 0.33545742105142173
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__rus::sigmoid",
+      "P2": 0.11425815269415741
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__rus_seed43::none",
+      "P2": 0.30613293025070515
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__rus_seed43::sigmoid",
+      "P2": 0.09930032743707172
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__rus_seed71::none",
+      "P2": 0.30013078578382235
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__rus_seed71::sigmoid",
+      "P2": 0.09723927824808822
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__weighted::none",
+      "P2": 0.29172326644365326
+    },
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__weighted::sigmoid",
+      "P2": 0.09510924873769272
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "dummy__none::none",
+      "P2": 0.0
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__none::none",
+      "P2": 0.08003754855227221
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__none::sigmoid",
+      "P2": 0.07424701231605381
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__rus::none",
+      "P2": 0.21960309877079043
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__rus::sigmoid",
+      "P2": 0.06513505336130251
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__rus_seed43::none",
+      "P2": 0.26050452805495833
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__rus_seed43::sigmoid",
+      "P2": 0.07801229142190651
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__rus_seed71::none",
+      "P2": 0.15675032614010792
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__rus_seed71::sigmoid",
+      "P2": 0.041604827615305505
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__weighted::none",
+      "P2": 0.21156026656745652
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "lightgbm__weighted::sigmoid",
+      "P2": 0.06710119818486882
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__none::none",
+      "P2": 0.06469227692427161
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__none::sigmoid",
+      "P2": 0.06591394070041691
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__rus::none",
+      "P2": 0.23687197636631602
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__rus::sigmoid",
+      "P2": 0.07518779695285721
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__rus_seed43::none",
+      "P2": 0.22807108485739153
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__rus_seed43::sigmoid",
+      "P2": 0.06879363026913471
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__rus_seed71::none",
+      "P2": 0.24465308210572403
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__rus_seed71::sigmoid",
+      "P2": 0.07548510559165822
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__weighted::none",
+      "P2": 0.23687762105321442
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__weighted::sigmoid",
+      "P2": 0.07387707732702162
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "dummy__none::none",
+      "P2": 0.0
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__none::none",
+      "P2": 0.17250394859177293
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__none::sigmoid",
+      "P2": 0.16961906935966783
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__rus::none",
+      "P2": 0.4520560029516539
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__rus::sigmoid",
+      "P2": 0.17022750711732543
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__rus_seed43::none",
+      "P2": 0.39180960751641497
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__rus_seed43::sigmoid",
+      "P2": 0.13694562130910243
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__rus_seed71::none",
+      "P2": 0.42878322557798276
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__rus_seed71::sigmoid",
+      "P2": 0.15590749221350023
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__weighted::none",
+      "P2": 0.46622731085209823
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__weighted::sigmoid",
+      "P2": 0.18553557336592522
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__none::none",
+      "P2": 0.17548591586153992
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__none::sigmoid",
+      "P2": 0.17571316379808272
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__rus::none",
+      "P2": 0.49063264477445395
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__rus::sigmoid",
+      "P2": 0.19238186200139762
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__rus_seed43::none",
+      "P2": 0.41848232397740054
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__rus_seed43::sigmoid",
+      "P2": 0.15231811328919811
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__rus_seed71::none",
+      "P2": 0.49482689305007355
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__rus_seed71::sigmoid",
+      "P2": 0.19577321449315832
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__weighted::none",
+      "P2": 0.47116345228874423
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "logistic_regression__weighted::sigmoid",
+      "P2": 0.18236476752393382
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "dummy__none::none",
+      "P2": 0.19886995976371882
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__none::none",
+      "P2": 0.23003059519087324
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__none::sigmoid",
+      "P2": 0.23087929289838083
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__rus::none",
+      "P2": 0.5125953989692678
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__rus::sigmoid",
+      "P2": 0.20746339147447324
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__rus_seed43::none",
+      "P2": 0.5269695607863175
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__rus_seed43::sigmoid",
+      "P2": 0.21919008030416823
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__rus_seed71::none",
+      "P2": 0.5010041170487417
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__rus_seed71::sigmoid",
+      "P2": 0.19984269946649233
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__weighted::none",
+      "P2": 0.5020605646457019
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__weighted::sigmoid",
+      "P2": 0.20766105366157991
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__none::none",
+      "P2": 0.22122193405128443
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__none::sigmoid",
+      "P2": 0.22067670429622133
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__rus::none",
+      "P2": 0.49783583818438054
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__rus::sigmoid",
+      "P2": 0.19666791353842591
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__rus_seed43::none",
+      "P2": 0.5403094500014806
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__rus_seed43::sigmoid",
+      "P2": 0.22675835913314743
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__rus_seed71::none",
+      "P2": 0.5192028917475094
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__rus_seed71::sigmoid",
+      "P2": 0.21137845097743913
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__weighted::none",
+      "P2": 0.47988562011600905
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "logistic_regression__weighted::sigmoid",
+      "P2": 0.18750516205617532
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "dummy__none::none",
+      "P2": 0.0
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__none::none",
+      "P2": 0.08003754855227221
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__none::sigmoid",
+      "P2": 0.07424701231605381
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__rus::none",
+      "P2": 0.25029656935520483
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__rus::sigmoid",
+      "P2": 0.07639941547111272
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__rus_seed43::none",
+      "P2": 0.26050452805495833
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__rus_seed43::sigmoid",
+      "P2": 0.07801229142190651
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__rus_seed71::none",
+      "P2": 0.27287591347504625
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__rus_seed71::sigmoid",
+      "P2": 0.08254839512850622
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__weighted::none",
+      "P2": 0.21973073163439744
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "lightgbm__weighted::sigmoid",
+      "P2": 0.07011604761853261
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__none::none",
+      "P2": 0.08653442269288922
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__none::sigmoid",
+      "P2": 0.08771577321638152
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__rus::none",
+      "P2": 0.25895415926588633
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__rus::sigmoid",
+      "P2": 0.08339278190508441
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__rus_seed43::none",
+      "P2": 0.28151756778175613
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__rus_seed43::sigmoid",
+      "P2": 0.08919346546655892
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__rus_seed71::none",
+      "P2": 0.24465308210572403
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__rus_seed71::sigmoid",
+      "P2": 0.07548510559165822
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__weighted::none",
+      "P2": 0.28183117346348535
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__weighted::sigmoid",
+      "P2": 0.09112683591362981
+    }
+  ],
+  "selected_policies": [
+    {
+      "scenario": "main",
+      "prediction_key": "logistic_regression__weighted::none",
+      "policy": "P2",
+      "threshold": 0.29172326644365326,
+      "mean_utility_V": 0.5372367745249101,
+      "approval_rate_V": 0.1391884951206985
+    },
+    {
+      "scenario": "lower_income",
+      "prediction_key": "logistic_regression__rus::none",
+      "policy": "P2",
+      "threshold": 0.23687197636631602,
+      "mean_utility_V": 0.08628659476117104,
+      "approval_rate_V": 0.0667693888032871
+    },
+    {
+      "scenario": "higher_income",
+      "prediction_key": "lightgbm__none::none",
+      "policy": "P2",
+      "threshold": 0.17250394859177293,
+      "mean_utility_V": 1.778120184899846,
+      "approval_rate_V": 0.46250642013353876
+    },
+    {
+      "scenario": "lower_loss",
+      "prediction_key": "lightgbm__weighted::none",
+      "policy": "P2",
+      "threshold": 0.5020605646457019,
+      "mean_utility_V": 1.800719054956343,
+      "approval_rate_V": 0.58371854134566
+    },
+    {
+      "scenario": "higher_loss",
+      "prediction_key": "logistic_regression__weighted::none",
+      "policy": "P2",
+      "threshold": 0.28183117346348535,
+      "mean_utility_V": 0.31278890600924497,
+      "approval_rate_V": 0.12403697996918336
+    }
+  ],
+  "primary_variant_ids": [
+    "lightgbm__none",
+    "lightgbm__rus",
+    "lightgbm__weighted",
+    "logistic_regression__none",
+    "logistic_regression__rus",
+    "logistic_regression__weighted"
+  ],
+  "input_hashes": {
+    "data/processed/creditscoring2_cleaned.csv": "be71637a164631a5cbb12f08e9f5694a294e991994141d1225e519bf1df8c631",
+    "data/splits/pakdd2009_empulse_v1.csv": "d043fcce9ace3c5a99c9fdff2164c822c66b8cc303bc567f49f7a7b26b9d78a3",
+    "results/balancing/selected_models.json": "bcc26618abf89573b47645afa711bbcf6efad4959e4f752de5b6a93392987a32",
+    "results/calibration/predictions_V.csv": "92aa4dd0cf3c5da31dde9f5cd50e6399feb23fc81e214abe34127b438029190e",
+    "results/calibration/calibrators.json": "a97874f6127935a387554fbcd15c887832330828f648c285f9a6d5d8ddf00909",
+    "models/scoring/logistic_regression__none.joblib": "d179260c0dc51be8296c9454ffdab6f03478e15886930faac8fce699f197b5be",
+    "models/scoring/logistic_regression__weighted.joblib": "735dbfeef37b2df47533e656cf5e9d586fc792dd800b000dae5a73306f0cfbd8",
+    "models/scoring/logistic_regression__rus.joblib": "3704d407cbf969014ac598a7c339bb1f7d04c6a18f7936d4292d22019f08a6b3",
+    "models/scoring/lightgbm__none.joblib": "7ea09da80350f06946ae9d5d3fa58eb15e5440c65578e60bdc833f6a88bcd9c9",
+    "models/scoring/lightgbm__weighted.joblib": "0144ce76fd94330c03b6cf085c188042f7c83c95da6af07c1e1f36dab2ab86e4",
+    "models/scoring/lightgbm__rus.joblib": "6d25da3ff401be92d3f61f7d9b14c45c3e2f11144c0f57f62d3cad786929e42d",
+    "models/scoring/logistic_regression__rus_seed43.joblib": "30c5e966d175817dc9873a2698ffa9d23cea0dd0cd57f0eca1cd2139bc0ade42",
+    "models/scoring/logistic_regression__rus_seed71.joblib": "f58ab66395c2c0e3f06737d2782cfc10d9c346917999359617940303dc37deb1",
+    "models/scoring/lightgbm__rus_seed43.joblib": "b5f85c5ae95810a7ece056ee77635e4be5d0c76c905f5b24577807cbd75b2bb9",
+    "models/scoring/lightgbm__rus_seed71.joblib": "47d5c98a2e367f6fce6c699d0b7e74c93b7269c27438a499b78798a519ca6c2c"
+  },
+  "upstream_artifact_mismatches": [
+    "results/baseline/selected_models.json",
+    "results/baseline/cv_scores.csv",
+    "results/baseline/cv_summary.csv",
+    "results/baseline/predictions_C.csv",
+    "results/baseline/predictions_V.csv"
+  ],
+  "bootstrap": {
+    "repeats": 2000,
+    "seed": 2026,
+    "confidence_level": 0.95,
+    "paired": true,
+    "refit": false
+  },
+  "hypotheses": {
+    "H1": "LR: Brier weighted raw - none raw > 0",
+    "H2": "LR weighted: Brier sigmoid - raw < 0",
+    "H3": "LightGBM sigmoid: U(weighted, own P2) - U(none, own P2) > 0; R=8,D=60",
+    "H4": "LR weighted: U(sigmoid,P1) - U(raw,P1) > 0; R=8,D=60"
+  },
+  "E_used_for_selection": false
+}

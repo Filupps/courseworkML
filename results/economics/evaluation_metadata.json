@@ -1,0 +1,41 @@
+{
+  "dataset_id": "pakdd2009_empulse_v1",
+  "plan_sha256": "924bfd8d551df7bcd8d80a2a00b5fbe3f34155624a585592cd0611f3a68001d2",
+  "input_hashes": {
+    "data/processed/creditscoring2_cleaned.csv": "be71637a164631a5cbb12f08e9f5694a294e991994141d1225e519bf1df8c631",
+    "data/splits/pakdd2009_empulse_v1.csv": "d043fcce9ace3c5a99c9fdff2164c822c66b8cc303bc567f49f7a7b26b9d78a3",
+    "results/balancing/selected_models.json": "bcc26618abf89573b47645afa711bbcf6efad4959e4f752de5b6a93392987a32",
+    "results/calibration/predictions_V.csv": "92aa4dd0cf3c5da31dde9f5cd50e6399feb23fc81e214abe34127b438029190e",
+    "results/calibration/calibrators.json": "a97874f6127935a387554fbcd15c887832330828f648c285f9a6d5d8ddf00909",
+    "models/scoring/logistic_regression__none.joblib": "d179260c0dc51be8296c9454ffdab6f03478e15886930faac8fce699f197b5be",
+    "models/scoring/logistic_regression__weighted.joblib": "735dbfeef37b2df47533e656cf5e9d586fc792dd800b000dae5a73306f0cfbd8",
+    "models/scoring/logistic_regression__rus.joblib": "3704d407cbf969014ac598a7c339bb1f7d04c6a18f7936d4292d22019f08a6b3",
+    "models/scoring/lightgbm__none.joblib": "7ea09da80350f06946ae9d5d3fa58eb15e5440c65578e60bdc833f6a88bcd9c9",
+    "models/scoring/lightgbm__weighted.joblib": "0144ce76fd94330c03b6cf085c188042f7c83c95da6af07c1e1f36dab2ab86e4",
+    "models/scoring/lightgbm__rus.joblib": "6d25da3ff401be92d3f61f7d9b14c45c3e2f11144c0f57f62d3cad786929e42d",
+    "models/scoring/logistic_regression__rus_seed43.joblib": "30c5e966d175817dc9873a2698ffa9d23cea0dd0cd57f0eca1cd2139bc0ade42",
+    "models/scoring/logistic_regression__rus_seed71.joblib": "f58ab66395c2c0e3f06737d2782cfc10d9c346917999359617940303dc37deb1",
+    "models/scoring/lightgbm__rus_seed43.joblib": "b5f85c5ae95810a7ece056ee77635e4be5d0c76c905f5b24577807cbd75b2bb9",
+    "models/scoring/lightgbm__rus_seed71.joblib": "47d5c98a2e367f6fce6c699d0b7e74c93b7269c27438a499b78798a519ca6c2c"
+  },
+  "final_test_completed": true,
+  "E_used_for_selection": false,
+  "model_refit": false,
+  "calibrator_refit": false,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.6.0"
+  },
+  "limitations": [
+    "Conditional utility, not observed bank profit",
+    "No customer ID or temporal validation",
+    "Fixed-model row bootstrap",
+    "Four marginal intervals; no multiplicity correction"
+  ]
+}

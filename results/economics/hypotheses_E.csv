@@ -1,0 +1,5 @@
+hypothesis,comparison,split,effect,ci_low,ci_high,expected_direction,confidence_level,interpretation
+H1,LR: Brier weighted raw − none raw,E,0.07768415812324042,0.0719976845143587,0.08345053166342983,positive,0.95,Направление согласуется с гипотезой
+H2,LR weighted: Brier sigmoid − raw,E,-0.07761303636203427,-0.08339219061188773,-0.07192794945717647,negative,0.95,Направление согласуется с гипотезой
+H3,"LightGBM sigmoid: U(weighted,P2) − U(none,P2)",E,-0.011639849366655255,-0.15886682642930502,0.13693940431359122,positive,0.95,Интервал включает ноль; убедительного различия нет
+H4,"LR weighted: U(sigmoid,P1) − U(raw,P1)",E,0.47928791509756935,0.247158507360493,0.6956521739130435,positive,0.95,Направление согласуется с гипотезой

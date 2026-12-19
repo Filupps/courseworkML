@@ -1,0 +1,6 @@
+scenario,prediction_key,policy,threshold,mean_utility_V,approval_rate_V
+main,logistic_regression__weighted::none,P2,0.29172326644365326,0.5372367745249101,0.1391884951206985
+lower_income,logistic_regression__rus::none,P2,0.23687197636631602,0.08628659476117104,0.0667693888032871
+higher_income,lightgbm__none::none,P2,0.17250394859177293,1.778120184899846,0.46250642013353876
+lower_loss,lightgbm__weighted::none,P2,0.5020605646457019,1.800719054956343,0.58371854134566
+higher_loss,logistic_regression__weighted::none,P2,0.28183117346348535,0.31278890600924497,0.12403697996918336
